@@ -1,0 +1,1734 @@
+{
+  "classrooms": [
+    {
+      "id": "B1-101",
+      "roomNumber": "101",
+      "building": "Block 1",
+      "floor": "Ground Floor",
+      "status": "Event",
+      "currentActivity": "Python Workshop",
+      "facultyName": "ere",
+      "endTime": "16:30",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Service Due",
+          "icon": "⚠"
+        },
+        {
+          "name": "AC",
+          "status": "Not Working",
+          "icon": "🔴"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-102",
+      "roomNumber": "102",
+      "building": "Block 1",
+      "floor": "Ground Floor",
+      "status": "Occupied",
+      "currentActivity": "Lecture: Applied Physics",
+      "facultyName": "Dr. R. K. Patel",
+      "endTime": "11:20",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Smart Board",
+          "status": "Not Working",
+          "icon": "🔴"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "Degree",
+      "semester": "Sem 1",
+      "startTime": "10:30"
+    },
+    {
+      "id": "B1-103",
+      "roomNumber": "103",
+      "building": "Block 1",
+      "floor": "Ground Floor",
+      "status": "Event",
+      "currentActivity": "Lecture: Data Structures",
+      "facultyName": "ds",
+      "endTime": "ds",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-104",
+      "roomNumber": "104",
+      "building": "Block 1",
+      "floor": "Ground Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-105",
+      "roomNumber": "105",
+      "building": "Block 1",
+      "floor": "Ground Floor",
+      "status": "Occupied",
+      "currentActivity": "Lecture: Basic Mathematics",
+      "facultyName": "Prof. H. J. Mehta",
+      "endTime": "11:20",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Smart Board",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "Diploma",
+      "semester": "Sem 1",
+      "startTime": "10:30"
+    },
+    {
+      "id": "B1-106",
+      "roomNumber": "106",
+      "building": "Block 1",
+      "floor": "Ground Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-107",
+      "roomNumber": "107",
+      "building": "Block 1",
+      "floor": "Ground Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-108",
+      "roomNumber": "108 (Electrical Lab)",
+      "building": "Block 1",
+      "floor": "Ground Floor",
+      "status": "Event",
+      "currentActivity": "AI & Ethics Debate",
+      "facultyName": "Prof. Sanjay Gupta",
+      "endTime": "17:00",
+      "capacity": "45 Students",
+      "equipment": [
+        {
+          "name": "Lab Kit",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "Degree",
+      "semester": "Sem 3",
+      "startTime": ""
+    },
+    {
+      "id": "B1-109",
+      "roomNumber": "109",
+      "building": "Block 1",
+      "floor": "Ground Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Smart Board",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-110",
+      "roomNumber": "110 (Library)",
+      "building": "Block 1",
+      "floor": "Ground Floor",
+      "status": "Available",
+      "currentActivity": "Self Study",
+      "facultyName": "Ms. Pooja Shah",
+      "endTime": "",
+      "capacity": "120 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Wi-Fi",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "PCs",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-201",
+      "roomNumber": "201",
+      "building": "Block 1",
+      "floor": "First Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-202",
+      "roomNumber": "202",
+      "building": "Block 1",
+      "floor": "First Floor",
+      "status": "Event",
+      "currentActivity": "Hackathon Info Session",
+      "facultyName": "Dr. Shah",
+      "endTime": "16:30",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Smart Board",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "Degree",
+      "semester": "Sem 3",
+      "startTime": ""
+    },
+    {
+      "id": "B1-203",
+      "roomNumber": "203",
+      "building": "Block 1",
+      "floor": "First Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-204",
+      "roomNumber": "204",
+      "building": "Block 1",
+      "floor": "First Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-205",
+      "roomNumber": "205",
+      "building": "Block 1",
+      "floor": "First Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-206",
+      "roomNumber": "206 (Computer Lab 1)",
+      "building": "Block 1",
+      "floor": "First Floor",
+      "status": "Occupied",
+      "currentActivity": "Practical: Java Programming",
+      "facultyName": "Prof. Amit Patel",
+      "endTime": "11:20",
+      "capacity": "30 Students",
+      "equipment": [
+        {
+          "name": "VDI Terminals",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "Diploma",
+      "semester": "Sem 3",
+      "startTime": "10:30"
+    },
+    {
+      "id": "B1-207",
+      "roomNumber": "207 (Computer Lab 2)",
+      "building": "Block 1",
+      "floor": "First Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "30 Students",
+      "equipment": [
+        {
+          "name": "VDI Terminals",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-208",
+      "roomNumber": "208 (Computer Lab 3)",
+      "building": "Block 1",
+      "floor": "First Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "30 Students",
+      "equipment": [
+        {
+          "name": "VDI Terminals",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-209",
+      "roomNumber": "209 (Computer Lab 4)",
+      "building": "Block 1",
+      "floor": "First Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "30 Students",
+      "equipment": [
+        {
+          "name": "VDI Terminals",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-210",
+      "roomNumber": "210 (Computer Lab 5)",
+      "building": "Block 1",
+      "floor": "First Floor",
+      "status": "Available",
+      "currentActivity": "Alumni Talk on Web3",
+      "facultyName": "Dr. Sunita Rao",
+      "endTime": "",
+      "capacity": "30 Students",
+      "equipment": [
+        {
+          "name": "VDI Terminals",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-301",
+      "roomNumber": "301",
+      "building": "Block 1",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-302",
+      "roomNumber": "302",
+      "building": "Block 1",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-303",
+      "roomNumber": "303",
+      "building": "Block 1",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-304",
+      "roomNumber": "304",
+      "building": "Block 1",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-305",
+      "roomNumber": "305",
+      "building": "Block 1",
+      "floor": "Second Floor",
+      "status": "Occupied",
+      "currentActivity": "Lecture: Mobile Computing",
+      "facultyName": "Prof. Nitin Kumar",
+      "endTime": "11:20",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Smart Board",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": "10:30"
+    },
+    {
+      "id": "B1-306",
+      "roomNumber": "306",
+      "building": "Block 1",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-307",
+      "roomNumber": "307",
+      "building": "Block 1",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-308",
+      "roomNumber": "308",
+      "building": "Block 1",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-309",
+      "roomNumber": "309",
+      "building": "Block 1",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B1-310",
+      "roomNumber": "310 (Seminar Hall)",
+      "building": "Block 1",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "Python Workshop",
+      "facultyName": "Dr. Shah",
+      "endTime": "",
+      "capacity": "150 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Audio System",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-111",
+      "roomNumber": "111",
+      "building": "Block 2",
+      "floor": "Ground Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-112",
+      "roomNumber": "112",
+      "building": "Block 2",
+      "floor": "Ground Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-113",
+      "roomNumber": "113",
+      "building": "Block 2",
+      "floor": "Ground Floor",
+      "status": "Event",
+      "currentActivity": "Robotics Exhibition",
+      "facultyName": "Dr. Vikas Verma",
+      "endTime": "15:30",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Smart Board",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "Diploma",
+      "semester": "Sem 3",
+      "startTime": ""
+    },
+    {
+      "id": "B2-114",
+      "roomNumber": "114",
+      "building": "Block 2",
+      "floor": "Ground Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-115",
+      "roomNumber": "115",
+      "building": "Block 2",
+      "floor": "Ground Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-116",
+      "roomNumber": "116",
+      "building": "Block 2",
+      "floor": "Ground Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-117",
+      "roomNumber": "117",
+      "building": "Block 2",
+      "floor": "Ground Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-118",
+      "roomNumber": "118",
+      "building": "Block 2",
+      "floor": "Ground Floor",
+      "status": "Occupied",
+      "currentActivity": "Lecture: Chemistry",
+      "facultyName": "Dr. Sunita Rao",
+      "endTime": "11:20",
+      "capacity": "65 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "Degree",
+      "semester": "Sem 1",
+      "startTime": "10:30"
+    },
+    {
+      "id": "B2-119",
+      "roomNumber": "119",
+      "building": "Block 2",
+      "floor": "Ground Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Smart Board",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-120",
+      "roomNumber": "120",
+      "building": "Block 2",
+      "floor": "Ground Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-211",
+      "roomNumber": "211",
+      "building": "Block 2",
+      "floor": "First Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-212",
+      "roomNumber": "212",
+      "building": "Block 2",
+      "floor": "First Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-213",
+      "roomNumber": "213",
+      "building": "Block 2",
+      "floor": "First Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-214",
+      "roomNumber": "214",
+      "building": "Block 2",
+      "floor": "First Floor",
+      "status": "Occupied",
+      "currentActivity": "Lecture: Microprocessors",
+      "facultyName": "Prof. Nitin Kumar",
+      "endTime": "11:20",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "Degree",
+      "semester": "Sem 5",
+      "startTime": "10:30"
+    },
+    {
+      "id": "B2-215",
+      "roomNumber": "215",
+      "building": "Block 2",
+      "floor": "First Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-216",
+      "roomNumber": "216",
+      "building": "Block 2",
+      "floor": "First Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Smart Board",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-217",
+      "roomNumber": "217",
+      "building": "Block 2",
+      "floor": "First Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-218",
+      "roomNumber": "218",
+      "building": "Block 2",
+      "floor": "First Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-219",
+      "roomNumber": "219",
+      "building": "Block 2",
+      "floor": "First Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-220",
+      "roomNumber": "220",
+      "building": "Block 2",
+      "floor": "First Floor",
+      "status": "Occupied",
+      "currentActivity": "Lecture: Database Administration",
+      "facultyName": "Prof. Amit Patel",
+      "endTime": "11:20",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Smart Board",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "Degree",
+      "semester": "Sem 5",
+      "startTime": "10:30"
+    },
+    {
+      "id": "B2-311",
+      "roomNumber": "311",
+      "building": "Block 2",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-312",
+      "roomNumber": "312",
+      "building": "Block 2",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-313",
+      "roomNumber": "313",
+      "building": "Block 2",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-314",
+      "roomNumber": "314",
+      "building": "Block 2",
+      "floor": "Second Floor",
+      "status": "Occupied",
+      "currentActivity": "Lecture: Data Structures",
+      "facultyName": "vd",
+      "endTime": "11:20",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": "10:30"
+    },
+    {
+      "id": "B2-315",
+      "roomNumber": "315",
+      "building": "Block 2",
+      "floor": "Second Floor",
+      "status": "Occupied",
+      "currentActivity": "Lecture: Discrete Math",
+      "facultyName": "Dr. Sunita Rao",
+      "endTime": "11:20",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Smart Board",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "Diploma",
+      "semester": "Sem 1",
+      "startTime": "10:30"
+    },
+    {
+      "id": "B2-316",
+      "roomNumber": "316",
+      "building": "Block 2",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-317",
+      "roomNumber": "317",
+      "building": "Block 2",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-318",
+      "roomNumber": "318",
+      "building": "Block 2",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-319",
+      "roomNumber": "319",
+      "building": "Block 2",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    },
+    {
+      "id": "B2-320",
+      "roomNumber": "320",
+      "building": "Block 2",
+      "floor": "Second Floor",
+      "status": "Available",
+      "currentActivity": "No Class",
+      "facultyName": "",
+      "endTime": "",
+      "capacity": "60 Students",
+      "equipment": [
+        {
+          "name": "Projector",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "Smart Board",
+          "status": "Working",
+          "icon": "✅"
+        },
+        {
+          "name": "AC",
+          "status": "Working",
+          "icon": "✅"
+        }
+      ],
+      "studentType": "",
+      "semester": "",
+      "startTime": ""
+    }
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "title": "Python Workshop",
+      "room": "B1-310",
+      "building": "Block 1",
+      "floor": "Second Floor",
+      "date": "2026-06-30",
+      "time": "14:00",
+      "duration": "2 Hours",
+      "organizer": "Coding Club",
+      "description": "Hands-on intro to Python syntax, functions, and standard libraries."
+    },
+    {
+      "id": "e2",
+      "title": "Hackathon Info Session",
+      "room": "B1-202",
+      "building": "Block 1",
+      "floor": "First Floor",
+      "date": "2026-07-01",
+      "time": "15:30",
+      "duration": "1 Hour",
+      "organizer": "CSI Student Chapter",
+      "description": "Details about rules, tracks, prizes, and team formations."
+    },
+    {
+      "id": "e3",
+      "title": "Alumni Talk on Web3",
+      "room": "B1-210",
+      "building": "Block 1",
+      "floor": "First Floor",
+      "date": "2026-07-03",
+      "time": "11:00",
+      "duration": "1.5 Hours",
+      "organizer": "Placement Cell",
+      "description": "Distinguished alumni share industry trends in blockchain and decentralized apps."
+    },
+    {
+      "id": "e4",
+      "title": "AI & Ethics Debate",
+      "room": "B1-108",
+      "building": "Block 1",
+      "floor": "Ground Floor",
+      "date": "2026-07-04",
+      "time": "14:30",
+      "duration": "2 Hours",
+      "organizer": "Humanities Dept",
+      "description": "Panel discussion on implications of LLMs in education, art, and governance."
+    },
+    {
+      "id": "e5",
+      "title": "Robotics Exhibition",
+      "room": "B2-113",
+      "building": "Block 2",
+      "floor": "Ground Floor",
+      "date": "2026-07-06",
+      "time": "10:00",
+      "duration": "4 Hours",
+      "organizer": "Robotics Club",
+      "description": "Live demonstration of student-built drones, rovers, and robotic arms."
+    }
+  ],
+  "issues": [
+    {
+      "id": "issue-1782835597708",
+      "roomId": "B1-101",
+      "roomNumber": "101",
+      "equipment": "Projector",
+      "description": "Not working ",
+      "photoUrl": null,
+      "status": "Pending Faculty Approval",
+      "createdAt": "2026-06-30T16:06:37.709Z"
+    },
+    {
+      "id": "issue-1782835618851",
+      "roomId": "B1-101",
+      "roomNumber": "101",
+      "equipment": "Projector",
+      "description": "Not working\n\n",
+      "photoUrl": null,
+      "status": "Pending Faculty Approval",
+      "createdAt": "2026-06-30T16:06:58.851Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log-1789386885801",
+      "email": "faculty@saffrony.edu.in",
+      "role": "Faculty",
+      "timestamp": "2026-09-14T11:54:45.751Z"
+    },
+    {
+      "id": "log-1789386867310",
+      "email": "maintenance@saffrony.edu.in",
+      "role": "Maintenance",
+      "timestamp": "2026-09-14T11:54:27.261Z"
+    },
+    {
+      "id": "log-1782978747124",
+      "email": "admin@saffrony.edu.in",
+      "role": "Admin",
+      "timestamp": "2026-07-02T07:52:27.104Z"
+    },
+    {
+      "id": "log-1782931185231",
+      "email": "123@gmail.com",
+      "role": "Student",
+      "timestamp": "2026-07-01T18:39:45.224Z"
+    },
+    {
+      "id": "log-1782930802811",
+      "email": "admin@saffrony.edu.in",
+      "role": "Admin",
+      "timestamp": "2026-07-01T18:33:22.798Z"
+    },
+    {
+      "id": "log-1782930703421",
+      "email": "094@gmail.com",
+      "role": "Student",
+      "timestamp": "2026-07-01T18:31:43.378Z"
+    },
+    {
+      "id": "log-1782928156949",
+      "email": "faculty@saffrony.edu.in",
+      "role": "Faculty",
+      "timestamp": "2026-07-01T17:49:16.939Z"
+    },
+    {
+      "id": "log-1782927486752",
+      "email": "admin@saffrony.edu.in",
+      "role": "Admin",
+      "timestamp": "2026-07-01T17:38:06.745Z"
+    },
+    {
+      "id": "log-1782927469666",
+      "email": "1234@gmail.com",
+      "role": "Student",
+      "timestamp": "2026-07-01T17:37:49.656Z"
+    },
+    {
+      "id": "log-1782926977013",
+      "email": "admin@saffrony.edu.in",
+      "role": "Admin",
+      "timestamp": "2026-07-01T17:29:37.005Z"
+    },
+    {
+      "id": "log-1782926940094",
+      "email": "admin@gmail.com",
+      "role": "Student",
+      "timestamp": "2026-07-01T17:29:00.084Z"
+    },
+    {
+      "id": "log-1782926925920",
+      "email": "admin@gmail.com",
+      "role": "Student",
+      "timestamp": "2026-07-01T17:28:45.913Z"
+    },
+    {
+      "id": "log-1782926904536",
+      "email": "123@gmail.com",
+      "role": "Student",
+      "timestamp": "2026-07-01T17:28:24.525Z"
+    },
+    {
+      "id": "log-1782925725219",
+      "email": "maintenance@saffrony.edu.in",
+      "role": "Maintenance",
+      "timestamp": "2026-07-01T17:08:45.178Z"
+    },
+    {
+      "id": "log-1782851127619",
+      "email": "admin@saffrony.edu.in",
+      "role": "Admin",
+      "timestamp": "2026-06-30T20:25:27.611Z"
+    },
+    {
+      "id": "log-1782851112134",
+      "email": "maintenance@saffrony.edu.in",
+      "role": "Maintenance",
+      "timestamp": "2026-06-30T20:25:12.126Z"
+    },
+    {
+      "id": "log-1782851083916",
+      "email": "faculty@saffrony.edu.in",
+      "role": "Faculty",
+      "timestamp": "2026-06-30T20:24:43.906Z"
+    },
+    {
+      "id": "log-1782851049655",
+      "email": "hetvamehta094@gmail.com",
+      "role": "Student",
+      "timestamp": "2026-06-30T20:24:09.643Z"
+    },
+    {
+      "id": "log-1782849045315",
+      "email": "faculty@saffrony.edu.in",
+      "role": "Faculty",
+      "timestamp": "2026-06-30T19:50:45.309Z"
+    },
+    {
+      "id": "log-1782848934043",
+      "email": "admin@saffrony.edu.in",
+      "role": "Admin",
+      "timestamp": "2026-06-30T19:48:54.031Z"
+    },
+    {
+      "id": "log-1782848896594",
+      "email": "maintenance@saffrony.edu.in",
+      "role": "Maintenance",
+      "timestamp": "2026-06-30T19:48:16.584Z"
+    },
+    {
+      "id": "log-1782848857922",
+      "email": "hetvamehta094@gmail.com",
+      "role": "Student",
+      "timestamp": "2026-06-30T19:47:37.913Z"
+    },
+    {
+      "id": "log-1782848216852",
+      "email": "faculty@saffrony.edu.in",
+      "role": "Faculty",
+      "timestamp": "2026-06-30T19:36:56.844Z"
+    },
+    {
+      "id": "log-1782847972193",
+      "email": "hetvamehta094@gmail.com",
+      "role": "Student",
+      "timestamp": "2026-06-30T19:32:52.142Z"
+    }
+  ]
+}
